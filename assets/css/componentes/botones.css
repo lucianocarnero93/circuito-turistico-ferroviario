@@ -1,0 +1,169 @@
+/* ============================================= */
+/* COMPONENTE: BOTONES */
+/* ============================================= */
+
+.boton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espacio-sm);
+    padding: var(--espacio-md) var(--espacio-xl);
+    border-radius: var(--radio-borde-xl);
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: all var(--transicion-normal);
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: var(--tamano-fuente-base);
+    line-height: 1;
+    position: relative;
+    overflow: hidden;
+}
+
+.boton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+/* Variantes de Botón */
+.boton-primario {
+    background: var(--color-primario);
+    color: white;
+    border-color: var(--color-primario);
+}
+
+.boton-primario:hover:not(:disabled) {
+    background: var(--color-primario-oscuro);
+    border-color: var(--color-primario-oscuro);
+    transform: translateY(-2px);
+    box-shadow: var(--sombra-media);
+}
+
+.boton-secundario {
+    background: transparent;
+    color: var(--color-primario);
+    border-color: var(--color-primario);
+}
+
+.boton-secundario:hover:not(:disabled) {
+    background: var(--color-primario);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: var(--sombra-media);
+}
+
+.boton-contorno {
+    background: transparent;
+    color: var(--color-texto-oscuro);
+    border-color: var(--color-texto-muy-claro);
+}
+
+.boton-contorno:hover:not(:disabled) {
+    border-color: var(--color-primario);
+    color: var(--color-primario);
+    transform: translateY(-2px);
+}
+
+.boton-acento {
+    background: var(--color-acento);
+    color: var(--color-texto-oscuro);
+    border-color: var(--color-acento);
+}
+
+.boton-acento:hover:not(:disabled) {
+    background: var(--color-acento-oscuro);
+    border-color: var(--color-acento-oscuro);
+    transform: translateY(-2px);
+}
+
+/* Tamaños de Botón */
+.boton-pequeno {
+    padding: var(--espacio-sm) var(--espacio-lg);
+    font-size: var(--tamano-fuente-sm);
+}
+
+.boton-grande {
+    padding: var(--espacio-lg) var(--espacio-2xl);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.boton-muy-grande {
+    padding: var(--espacio-xl) var(--espacio-3xl);
+    font-size: var(--tamano-fuente-xl);
+    font-weight: 700;
+}
+
+/* Botón con icono */
+.boton-con-icono {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espacio-sm);
+}
+
+.boton-solo-icono {
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Grupo de botones */
+.grupo-botones {
+    display: inline-flex;
+    gap: var(--espacio-md);
+    flex-wrap: wrap;
+}
+
+.grupo-botones .boton {
+    margin: 0;
+}
+
+/* Efectos especiales */
+.boton-cargando {
+    position: relative;
+    color: transparent !important;
+}
+
+.boton-cargando::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 2px solid transparent;
+    border-top: 2px solid currentColor;
+    border-radius: 50%;
+    animation: girar 1s linear infinite;
+}
+
+@keyframes girar {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Botones de acción flotantes */
+.boton-flotante {
+    position: fixed;
+    bottom: var(--espacio-xl);
+    right: var(--espacio-xl);
+    z-index: var(--z-fijo);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--color-primario);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--sombra-fuerte);
+    transition: all var(--transicion-normal);
+}
+
+.boton-flotante:hover {
+    transform: scale(1.1);
+    box-shadow: var(--sombra-muy-fuerte);
+}

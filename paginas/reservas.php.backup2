@@ -1,0 +1,57 @@
+<?php
+require_once '../configuracion/config-real.php';
+require_once '../includes/functions.php';
+
+/**
+ * Página: Reservas - Ruta Rieles & Flores
+ * Sistema completo de reservas para el circuito
+ */
+
+// Inicializar variables
+$reserva_exitosa = false;
+$error_reserva = null;
+
+// Procesar formulario de reserva
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['reservar'])) {
+    $resultado = procesarReserva($_POST);
+    if ($resultado['exito']) {
+        $reserva_exitosa = true;
+        $codigo_reserva = $resultado['codigo_reserva'];
+    } else {
+        $error_reserva = $resultado['error'];
+    }
+}
+
+// Obtener tours disponibles
+try {
+    $consulta_tours = "
+        SELECT t.*, 
+               (t.cupos_totales - COUNT(r.id)) as cupos_reales
+        FROM tours t
+        LEFT JOIN reservas r ON t.id = r.tour_id AND r.estado = 'confirmada'
+        WHERE t.fecha >= CURDATE() 
+          AND t.estado = 'disponible'
+        GROUP BY t.id
+        HAVING cupos_reales > 0
+        ORDER BY t.fecha ASC, t.hora ASC
+    ";
+    $tours_disponibles = $conexion->query($consulta_tours)->fetchAll();
+    
+} catch (PDOException $e) {
+    error_log("Error al obtener tours: " . $e->getMessage());
+    $tours_disponibles = [];
+}
+
+$page_title = "Reservas - Ruta Rieles & Flores";
+$meta_description = "Reserva tu tour en bicicleta por el circuito histórico y natural de Santa Fe";
+$current_page = 'reservas';
+
+require_once '../includes/header-completo.php';
+?>
+
+<!-- Aquí pon el resto del HTML de tu formulario -->
+<!-- (todo el contenido HTML que ya tenías) -->
+
+<?php
+require_once '../includes/footer.php';
+?>

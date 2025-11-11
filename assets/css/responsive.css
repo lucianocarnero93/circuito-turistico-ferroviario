@@ -1,0 +1,14 @@
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-list {
+        display: none;
+    }
+    
+    .header-container {
+        padding: 0 1rem;
+    }
+    
+    .main-content {
+        margin-top: 60px;
+    }
+}

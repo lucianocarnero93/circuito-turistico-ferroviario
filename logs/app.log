@@ -1,0 +1,25 @@
+[2025-11-11 22:32:50] ERROR: ERROR FATAL: Uncaught Error: Undefined constant "SITE_EMAIL" in /var/www/html/circuitoturistico/includes/footer.php:67
+Stack trace:
+#0 /var/www/html/circuitoturistico/index.php(257): require_once()
+#1 {main}
+  thrown en /var/www/html/circuitoturistico/includes/footer.php:67
+[2025-11-11 22:33:07] ERROR: ERROR FATAL: Uncaught Error: Undefined constant "SITE_EMAIL" in /var/www/html/circuitoturistico/includes/footer.php:67
+Stack trace:
+#0 /var/www/html/circuitoturistico/index.php(257): require_once()
+#1 {main}
+  thrown en /var/www/html/circuitoturistico/includes/footer.php:67
+[2025-11-11 22:33:18] ERROR: ERROR FATAL: Uncaught Error: Undefined constant "SITE_EMAIL" in /var/www/html/circuitoturistico/includes/footer.php:67
+Stack trace:
+#0 /var/www/html/circuitoturistico/index.php(257): require_once()
+#1 {main}
+  thrown en /var/www/html/circuitoturistico/includes/footer.php:67
+[2025-11-11 22:33:21] ERROR: ERROR FATAL: Uncaught Error: Undefined constant "SITE_EMAIL" in /var/www/html/circuitoturistico/includes/footer.php:67
+Stack trace:
+#0 /var/www/html/circuitoturistico/index.php(257): require_once()
+#1 {main}
+  thrown en /var/www/html/circuitoturistico/includes/footer.php:67
+[2025-11-11 22:33:23] ERROR: ERROR FATAL: Uncaught Error: Undefined constant "SITE_EMAIL" in /var/www/html/circuitoturistico/includes/footer.php:67
+Stack trace:
+#0 /var/www/html/circuitoturistico/index.php(257): require_once()
+#1 {main}
+  thrown en /var/www/html/circuitoturistico/includes/footer.php:67

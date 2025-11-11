@@ -1,0 +1,93 @@
+/* ============================================= */
+/* VARIABLES CSS - CON NOMBRES EN ESPAÑOL */
+/* ============================================= */
+
+:root {
+    /* Colores Principales */
+    --color-primario: #2E8B57;
+    --color-primario-oscuro: #267a4a;
+    --color-primario-claro: #3daa6d;
+    
+    --color-secundario: #8B4513;
+    --color-secundario-oscuro: #6b3410;
+    --color-secundario-claro: #a85a1a;
+    
+    --color-acento: #FFD700;
+    --color-acento-oscuro: #e6c200;
+    --color-acento-claro: #ffdf33;
+    
+    /* Escala de Grises */
+    --color-texto-oscuro: #333333;
+    --color-texto-medio: #666666;
+    --color-texto-claro: #999999;
+    --color-texto-muy-claro: #cccccc;
+    
+    --color-fondo-claro: #f9f9f9;
+    --color-fondo-blanco: #ffffff;
+    --color-fondo-oscuro: #1a1a1a;
+    
+    /* Colores Semánticos */
+    --color-exito: #28a745;
+    --color-advertencia: #ffc107;
+    --color-error: #dc3545;
+    --color-info: #17a2b8;
+    
+    /* Tipografía */
+    --fuente-principal: 'Roboto', sans-serif;
+    --fuente-secundaria: 'Open Sans', sans-serif;
+    
+    --tamano-fuente-xs: 0.75rem;   /* 12px */
+    --tamano-fuente-sm: 0.875rem;  /* 14px */
+    --tamano-fuente-base: 1rem;    /* 16px */
+    --tamano-fuente-lg: 1.125rem;  /* 18px */
+    --tamano-fuente-xl: 1.25rem;   /* 20px */
+    --tamano-fuente-2xl: 1.5rem;   /* 24px */
+    --tamano-fuente-3xl: 1.875rem; /* 30px */
+    --tamano-fuente-4xl: 2.25rem;  /* 36px */
+    
+    /* Espaciado */
+    --espacio-xs: 0.25rem;   /* 4px */
+    --espacio-sm: 0.5rem;    /* 8px */
+    --espacio-md: 1rem;      /* 16px */
+    --espacio-lg: 1.5rem;    /* 24px */
+    --espacio-xl: 2rem;      /* 32px */
+    --espacio-2xl: 3rem;     /* 48px */
+    --espacio-3xl: 4rem;     /* 64px */
+    
+    /* Bordes */
+    --radio-borde-sm: 0.25rem;  /* 4px */
+    --radio-borde-md: 0.5rem;   /* 8px */
+    --radio-borde-lg: 0.75rem;  /* 12px */
+    --radio-borde-xl: 1rem;     /* 16px */
+    
+    /* Sombras */
+    --sombra-suave: 0 1px 2px rgba(0, 0, 0, 0.1);
+    --sombra-media: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --sombra-fuerte: 0 10px 15px rgba(0, 0, 0, 0.1);
+    --sombra-muy-fuerte: 0 20px 25px rgba(0, 0, 0, 0.1);
+    
+    /* Transiciones */
+    --transicion-rapida: 0.15s ease;
+    --transicion-normal: 0.3s ease;
+    --transicion-lenta: 0.5s ease;
+    
+    /* Z-index */
+    --z-desplegable: 1000;
+    --z-fijo: 1020;
+    --z-modal: 1040;
+    --z-tooltip: 1060;
+    
+    /* Breakpoints */
+    --breakpoint-movil: 576px;
+    --breakpoint-tablet: 768px;
+    --breakpoint-escritorio: 992px;
+    --breakpoint-escritorio-xl: 1200px;
+}
+
+/* Variables para tipos de paradas */
+:root {
+    --color-parada-historica: #8B4513;
+    --color-parada-natural: #2E8B57;
+    --color-parada-gastronomica: #D4AF37;
+    --color-parada-recreativa: #6A5ACD;
+}

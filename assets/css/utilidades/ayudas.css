@@ -1,0 +1,158 @@
+/* ============================================= */
+/* UTILIDADES: CLASES AYUDANTES */
+/* ============================================= */
+
+/* Display */
+.oculto { display: none !important; }
+.bloque { display: block !important; }
+.en-linea { display: inline !important; }
+.en-linea-bloque { display: inline-block !important; }
+.flex { display: flex !important; }
+.flex-columna { flex-direction: column !important; }
+.grid { display: grid !important; }
+
+/* Flexbox */
+.justificar-centro { justify-content: center !important; }
+.justificar-entre { justify-content: space-between !important; }
+.justificar-alrededor { justify-content: space-around !important; }
+.alinear-centro { align-items: center !important; }
+.alinear-inicio { align-items: flex-start !important; }
+.alinear-final { align-items: flex-end !important; }
+.flex-1 { flex: 1 !important; }
+.flex-auto { flex: auto !important; }
+
+/* Grid */
+.grid-columnas-2 { grid-template-columns: repeat(2, 1fr) !important; }
+.grid-columnas-3 { grid-template-columns: repeat(3, 1fr) !important; }
+.grid-columnas-4 { grid-template-columns: repeat(4, 1fr) !important; }
+
+/* Espaciado */
+.sin-margen { margin: 0 !important; }
+.sin-margen-superior { margin-top: 0 !important; }
+.sin-margen-inferior { margin-bottom: 0 !important; }
+.margen-auto { margin: auto !important; }
+.margen-superior-auto { margin-top: auto !important; }
+
+.sin-padding { padding: 0 !important; }
+.sin-padding-superior { padding-top: 0 !important; }
+.sin-padding-inferior { padding-bottom: 0 !important; }
+
+/* Ancho y Alto */
+.ancho-completo { width: 100% !important; }
+.ancho-auto { width: auto !important; }
+.alto-completo { height: 100% !important; }
+.alto-auto { height: auto !important; }
+.alto-pantalla { height: 100vh !important; }
+
+/* Texto */
+.texto-izquierda { text-align: left !important; }
+.texto-derecha { text-align: right !important; }
+.texto-centro { text-align: center !important; }
+.texto-justificado { text-align: justify !important; }
+
+.texto-mayusculas { text-transform: uppercase !important; }
+.texto-minusculas { text-transform: lowercase !important; }
+.texto-capitalizar { text-transform: capitalize !important; }
+
+.texto-nowrap { white-space: nowrap !important; }
+.texto-wrap { white-space: normal !important; }
+
+/* Colores de texto */
+.texto-primario { color: var(--color-primario) !important; }
+.texto-secundario { color: var(--color-secundario) !important; }
+.texto-acento { color: var(--color-acento) !important; }
+.texto-blanco { color: white !important; }
+.texto-oscuro { color: var(--color-texto-oscuro) !important; }
+.texto-medio { color: var(--color-texto-medio) !important; }
+.texto-claro { color: var(--color-texto-claro) !important; }
+
+/* Fondos */
+.fondo-primario { background-color: var(--color-primario) !important; }
+.fondo-secundario { background-color: var(--color-secundario) !important; }
+.fondo-acento { background-color: var(--color-acento) !important; }
+.fondo-blanco { background-color: white !important; }
+.fondo-claro { background-color: var(--color-fondo-claro) !important; }
+.fondo-oscuro { background-color: var(--color-texto-oscuro) !important; }
+
+/* Bordes */
+.sin-borde { border: none !important; }
+.borde { border: 1px solid var(--color-texto-muy-claro) !important; }
+.borde-superior { border-top: 1px solid var(--color-texto-muy-claro) !important; }
+.borde-inferior { border-bottom: 1px solid var(--color-texto-muy-claro) !important; }
+
+.radio-borde-circulo { border-radius: 50% !important; }
+.radio-borde-xl { border-radius: var(--radio-borde-xl) !important; }
+.radio-borde-lg { border-radius: var(--radio-borde-lg) !important; }
+.radio-borde-md { border-radius: var(--radio-borde-md) !important; }
+.radio-borde-sm { border-radius: var(--radio-borde-sm) !important; }
+
+/* Sombras */
+.sombra-suave { box-shadow: var(--sombra-suave) !important; }
+.sombra-media { box-shadow: var(--sombra-media) !important; }
+.sombra-fuerte { box-shadow: var(--sombra-fuerte) !important; }
+.sin-sombra { box-shadow: none !important; }
+
+/* Posición */
+.posicion-relativa { position: relative !important; }
+.posicion-absoluta { position: absolute !important; }
+.posicion-fija { position: fixed !important; }
+.posicion-sticky { position: sticky !important; }
+
+/* Overflow */
+.overflow-oculto { overflow: hidden !important; }
+.overflow-auto { overflow: auto !important; }
+.overflow-visible { overflow: visible !important; }
+
+/* Opacidad */
+.opacidad-0 { opacity: 0 !important; }
+.opacidad-25 { opacity: 0.25 !important; }
+.opacidad-50 { opacity: 0.5 !important; }
+.opacidad-75 { opacity: 0.75 !important; }
+.opacidad-100 { opacity: 1 !important; }
+
+/* Pointer Events */
+.puntero-none { pointer-events: none !important; }
+.puntero-auto { pointer-events: auto !important; }
+
+/* Cursor */
+.cursor-pointer { cursor: pointer !important; }
+.cursor-default { cursor: default !important; }
+.cursor-not-allowed { cursor: not-allowed !important; }
+
+/* Visibilidad */
+.visible { visibility: visible !important; }
+.invisible { visibility: hidden !important; }
+
+/* Z-index */
+.z-0 { z-index: 0 !important; }
+.z-10 { z-index: 10 !important; }
+.z-20 { z-index: 20 !important; }
+.z-30 { z-index: 30 !important; }
+.z-40 { z-index: 40 !important; }
+.z-50 { z-index: 50 !important; }
+.z-auto { z-index: auto !important; }
+
+/* Scroll */
+.scroll-suave { scroll-behavior: smooth !important; }
+.scroll-auto { scroll-behavior: auto !important; }
+
+/* Selección de texto */
+.seleccion-none { user-select: none !important; }
+.seleccion-texto { user-select: text !important; }
+.seleccion-todo { user-select: all !important; }
+
+/* Imágenes */
+.imagen-cubrir { object-fit: cover !important; }
+.imagen-contener { object-fit: contain !important; }
+.imagen-escala { object-fit: scale-down !important; }
+
+/* Estados de interacción */
+.sin-evento { pointer-events: none !important; }
+.evento-auto { pointer-events: auto !important; }
+
+/* Print */
+@media print {
+    .no-imprimir { display: none !important; }
+    .solo-imprimir { display: block !important; }
+    .imprimir-blanco-negro { filter: grayscale(100%) !important; }
+}

@@ -1,0 +1,540 @@
+/* ============================================= */
+/* ESTILOS ESPECÍFICOS: PÁGINA RESERVAS */
+/* ============================================= */
+
+/* Hero de Reservas */
+.hero-reservas {
+    background: linear-gradient(135deg, #2E8B57 0%, #8B4513 100%);
+    text-align: center;
+    padding: 120px 0 80px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Confirmación de Reserva */
+.seccion-confirmacion {
+    padding: var(--espacio-3xl) 0;
+    background: var(--color-fondo-claro);
+}
+
+.tarjeta-confirmacion {
+    background: var(--color-fondo-blanco);
+    padding: var(--espacio-3xl);
+    border-radius: var(--radio-borde-xl);
+    box-shadow: var(--sombra-media);
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+    border: 2px solid var(--color-exito);
+}
+
+.icono-exito {
+    font-size: 4rem;
+    margin-bottom: var(--espacio-lg);
+    color: var(--color-exito);
+}
+
+.tarjeta-confirmacion h2 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-lg);
+}
+
+.codigo-reserva {
+    font-size: var(--tamano-fuente-lg);
+    background: var(--color-fondo-claro);
+    padding: var(--espacio-md);
+    border-radius: var(--radio-borde-md);
+    margin-bottom: var(--espacio-xl);
+}
+
+.acciones-confirmacion {
+    display: flex;
+    gap: var(--espacio-md);
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: var(--espacio-xl);
+}
+
+/* Proceso de Reserva */
+.seccion-proceso-reserva {
+    padding: var(--espacio-3xl) 0;
+}
+
+.seccion-proceso-reserva.oculto {
+    display: none;
+}
+
+/* Pasos del Proceso */
+.pasos-reserva {
+    display: flex;
+    justify-content: center;
+    margin-bottom: var(--espacio-3xl);
+    position: relative;
+}
+
+.pasos-reserva::before {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: 25%;
+    right: 25%;
+    height: 2px;
+    background: var(--color-texto-muy-claro);
+    z-index: 1;
+}
+
+.paso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espacio-sm);
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    max-width: 200px;
+}
+
+.numero-paso {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--color-fondo-claro);
+    border: 2px solid var(--color-texto-muy-claro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: var(--color-texto-medio);
+    transition: all var(--transicion-normal);
+}
+
+.paso.activo .numero-paso {
+    background: var(--color-primario);
+    border-color: var(--color-primario);
+    color: white;
+}
+
+.texto-paso {
+    font-size: var(--tamano-fuente-sm);
+    color: var(--color-texto-medio);
+    text-align: center;
+    font-weight: 500;
+}
+
+.paso.activo .texto-paso {
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+/* Contenido de los Pasos */
+.paso-contenido {
+    display: none;
+    animation: aparecerDeslizar 0.5s ease;
+}
+
+.paso-contenido.activo {
+    display: block;
+}
+
+.cabecera-paso {
+    text-align: center;
+    margin-bottom: var(--espacio-2xl);
+}
+
+.cabecera-paso h2 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-sm);
+}
+
+.cabecera-paso p {
+    color: var(--color-texto-medio);
+    font-size: var(--tamano-fuente-lg);
+}
+
+/* Grid de Tours */
+.grid-tours {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--espacio-lg);
+    margin-bottom: var(--espacio-2xl);
+}
+
+.tarjeta-tour {
+    position: relative;
+}
+
+.input-tour {
+    position: absolute;
+    opacity: 0;
+}
+
+.contenido-tour {
+    background: var(--color-fondo-blanco);
+    border: 2px solid var(--color-texto-muy-claro);
+    border-radius: var(--radio-borde-lg);
+    padding: var(--espacio-xl);
+    cursor: pointer;
+    transition: all var(--transicion-normal);
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-md);
+}
+
+.input-tour:checked + .contenido-tour {
+    border-color: var(--color-primario);
+    background: rgba(46, 139, 87, 0.05);
+    box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.1);
+}
+
+.contenido-tour:hover {
+    border-color: var(--color-primario);
+    transform: translateY(-2px);
+}
+
+.fecha-tour {
+    text-align: center;
+}
+
+.dia {
+    display: block;
+    font-size: var(--tamano-fuente-lg);
+    font-weight: 600;
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-xs);
+}
+
+.hora {
+    display: block;
+    font-size: var(--tamano-fuente-sm);
+    color: var(--color-texto-medio);
+    background: var(--color-fondo-claro);
+    padding: var(--espacio-xs) var(--espacio-sm);
+    border-radius: var(--radio-borde-md);
+    display: inline-block;
+}
+
+.info-tour {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-sm);
+    font-size: var(--tamano-fuente-sm);
+    color: var(--color-texto-medio);
+}
+
+.cupos-disponibles,
+.guia-tour {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-sm);
+}
+
+.precio-tour {
+    text-align: center;
+    padding-top: var(--espacio-md);
+    border-top: 1px solid var(--color-texto-muy-claro);
+}
+
+.desde {
+    display: block;
+    font-size: var(--tamano-fuente-xs);
+    color: var(--color-texto-medio);
+    margin-bottom: var(--espacio-xs);
+}
+
+.monto {
+    font-size: var(--tamano-fuente-xl);
+    font-weight: 700;
+    color: var(--color-primario);
+}
+
+/* Formulario */
+.grid-formulario {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--espacio-xl);
+    margin-bottom: var(--espacio-2xl);
+}
+
+.grupo-formulario {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-formulario.ancho-completo {
+    grid-column: 1 / -1;
+}
+
+.grupo-formulario label {
+    font-weight: 600;
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-sm);
+}
+
+.grupo-formulario input,
+.grupo-formulario select,
+.grupo-formulario textarea {
+    padding: var(--espacio-md);
+    border: 2px solid var(--color-texto-muy-claro);
+    border-radius: var(--radio-borde-md);
+    font-size: var(--tamano-fuente-base);
+    transition: border-color var(--transicion-normal);
+}
+
+.grupo-formulario input:focus,
+.grupo-formulario select:focus,
+.grupo-formulario textarea:focus {
+    outline: none;
+    border-color: var(--color-primario);
+}
+
+/* Resumen de Precios */
+.resumen-precios {
+    background: var(--color-fondo-claro);
+    padding: var(--espacio-xl);
+    border-radius: var(--radio-borde-lg);
+    margin-bottom: var(--espacio-2xl);
+}
+
+.resumen-precios h3 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-lg);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.detalle-precios {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-md);
+}
+
+.item-precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: var(--espacio-sm);
+    border-bottom: 1px solid var(--color-texto-muy-claro);
+}
+
+.item-precio.total {
+    border-bottom: none;
+    padding-top: var(--espacio-md);
+    border-top: 2px solid var(--color-texto-muy-claro);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.descuento-familiar {
+    font-size: var(--tamano-fuente-sm);
+    color: var(--color-exito);
+    font-weight: 500;
+}
+
+/* Resumen de Reserva */
+.resumen-reserva {
+    background: var(--color-fondo-claro);
+    padding: var(--espacio-2xl);
+    border-radius: var(--radio-borde-lg);
+    margin-bottom: var(--espacio-2xl);
+}
+
+.seccion-resumen {
+    margin-bottom: var(--espacio-xl);
+}
+
+.seccion-resumen:last-child {
+    margin-bottom: 0;
+}
+
+.seccion-resumen h3 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-md);
+    font-size: var(--tamano-fuente-lg);
+    border-bottom: 1px solid var(--color-texto-muy-claro);
+    padding-bottom: var(--espacio-sm);
+}
+
+.detalle-resumen p {
+    margin-bottom: var(--espacio-sm);
+    color: var(--color-texto-medio);
+}
+
+.detalle-resumen strong {
+    color: var(--color-texto-oscuro);
+}
+
+/* Términos y Condiciones */
+.terminos-condiciones {
+    background: var(--color-fondo-claro);
+    padding: var(--espacio-xl);
+    border-radius: var(--radio-borde-lg);
+    margin-bottom: var(--espacio-2xl);
+}
+
+.checkbox-terminos {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espacio-md);
+    margin-bottom: var(--espacio-md);
+    cursor: pointer;
+}
+
+.checkbox-terminos:last-child {
+    margin-bottom: 0;
+}
+
+.checkbox-terminos input {
+    margin-top: 2px;
+}
+
+.checkbox-terminos a {
+    color: var(--color-primario);
+    text-decoration: none;
+}
+
+.checkbox-terminos a:hover {
+    text-decoration: underline;
+}
+
+/* Error de Reserva */
+.error-reserva {
+    background: rgba(220, 53, 69, 0.1);
+    border: 1px solid var(--color-error);
+    color: var(--color-error);
+    padding: var(--espacio-md);
+    border-radius: var(--radio-borde-md);
+    margin-bottom: var(--espacio-xl);
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-sm);
+}
+
+/* Acciones de Paso */
+.acciones-paso {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--espacio-md);
+}
+
+/* Información de Reserva */
+.seccion-informacion-reserva {
+    padding: var(--espacio-3xl) 0;
+    background: var(--color-fondo-claro);
+}
+
+.grid-informacion {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--espacio-xl);
+}
+
+.tarjeta-informacion {
+    background: var(--color-fondo-blanco);
+    padding: var(--espacio-xl);
+    border-radius: var(--radio-borde-lg);
+    box-shadow: var(--sombra-suave);
+    text-align: center;
+}
+
+.tarjeta-informacion .icono-informacion {
+    font-size: 2.5rem;
+    margin-bottom: var(--espacio-md);
+}
+
+.tarjeta-informacion h3 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-md);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.tarjeta-informacion p {
+    color: var(--color-texto-medio);
+    margin-bottom: var(--espacio-sm);
+    line-height: 1.4;
+}
+
+.tarjeta-informacion p:last-child {
+    margin-bottom: 0;
+}
+
+.tarjeta-informacion strong {
+    color: var(--color-texto-oscuro);
+}
+
+/* Estados Vacíos */
+.estado-vacio-tours {
+    text-align: center;
+    padding: var(--espacio-3xl);
+    background: var(--color-fondo-blanco);
+    border-radius: var(--radio-borde-xl);
+    border: 2px dashed var(--color-texto-muy-claro);
+}
+
+.estado-vacio-tours .icono-estado {
+    font-size: 4rem;
+    margin-bottom: var(--espacio-lg);
+    opacity: 0.5;
+}
+
+.estado-vacio-tours h3 {
+    color: var(--color-texto-medio);
+    margin-bottom: var(--espacio-md);
+}
+
+.estado-vacio-tours p {
+    color: var(--color-texto-claro);
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pasos-reserva {
+        flex-direction: column;
+        gap: var(--espacio-lg);
+        align-items: center;
+    }
+    
+    .pasos-reserva::before {
+        display: none;
+    }
+    
+    .paso {
+        flex-direction: row;
+        max-width: none;
+        width: 100%;
+        gap: var(--espacio-md);
+    }
+    
+    .grid-tours {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-formulario {
+        grid-template-columns: 1fr;
+    }
+    
+    .acciones-paso {
+        flex-direction: column;
+    }
+    
+    .acciones-paso .boton {
+        width: 100%;
+    }
+    
+    .grid-informacion {
+        grid-template-columns: 1fr;
+    }
+}
+
+@keyframes aparecerDeslizar {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
