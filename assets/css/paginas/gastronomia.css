@@ -1,0 +1,374 @@
+/* ============================================= */
+/* ESTILOS ESPECÍFICOS: PÁGINA GASTRONOMÍA */
+/* ============================================= */
+
+/* Hero de Gastronomía */
+.hero-gastronomia {
+    background: linear-gradient(135deg, #8B4513 0%, #D4AF37 100%);
+    text-align: center;
+    padding: 120px 0 80px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.estadisticas-gastronomia {
+    display: flex;
+    justify-content: center;
+    gap: var(--espacio-2xl);
+    margin-top: var(--espacio-2xl);
+    flex-wrap: wrap;
+}
+
+.estadistica-gastronomia {
+    text-align: center;
+}
+
+.estadistica-gastronomia .numero-estadistica {
+    font-size: var(--tamano-fuente-3xl);
+    font-weight: 700;
+    color: var(--color-acento);
+    display: block;
+}
+
+.estadistica-gastronomia .etiqueta-estadistica {
+    font-size: var(--tamano-fuente-sm);
+    opacity: 0.9;
+}
+
+/* Tipos de Gastronomía */
+.seccion-tipos-gastronomia {
+    padding: var(--espacio-3xl) 0;
+    background: var(--color-fondo-claro);
+}
+
+.grid-tipos-gastronomia {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: var(--espacio-2xl);
+    margin-top: var(--espacio-2xl);
+}
+
+.tarjeta-tipo-gastronomia {
+    background: var(--color-fondo-blanco);
+    padding: var(--espacio-2xl);
+    border-radius: var(--radio-borde-xl);
+    box-shadow: var(--sombra-media);
+    text-align: center;
+    transition: all var(--transicion-normal);
+    border-top: 4px solid var(--color-secundario);
+}
+
+.tarjeta-tipo-gastronomia:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-fuerte);
+}
+
+.tarjeta-tipo-gastronomia .icono-tipo {
+    font-size: 3rem;
+    margin-bottom: var(--espacio-lg);
+}
+
+.tarjeta-tipo-gastronomia h3 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-md);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.tarjeta-tipo-gastronomia p {
+    color: var(--color-texto-medio);
+    line-height: 1.5;
+}
+
+/* Gastronomía por Parada */
+.seccion-gastronomia-paradas {
+    padding: var(--espacio-3xl) 0;
+}
+
+.lista-gastronomia-paradas {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-3xl);
+    margin-top: var(--espacio-2xl);
+}
+
+.parada-gastronomica {
+    background: var(--color-fondo-blanco);
+    border-radius: var(--radio-borde-xl);
+    overflow: hidden;
+    box-shadow: var(--sombra-media);
+}
+
+.cabecera-parada-gastronomica {
+    background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-secundario) 100%);
+    padding: var(--espacio-xl) var(--espacio-2xl);
+    color: white;
+}
+
+.titulo-parada {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-md);
+    margin: 0;
+    font-size: var(--tamano-fuente-xl);
+}
+
+.numero-parada {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: var(--tamano-fuente-lg);
+}
+
+.grid-opciones-gastronomicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: var(--espacio-xl);
+    padding: var(--espacio-2xl);
+}
+
+/* Tarjeta Gastronómica */
+.tarjeta-gastronomica {
+    background: var(--color-fondo-blanco);
+    border-radius: var(--radio-borde-lg);
+    overflow: hidden;
+    box-shadow: var(--sombra-suave);
+    transition: all var(--transicion-normal);
+    border: 2px solid transparent;
+}
+
+.tarjeta-gastronomica:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-media);
+}
+
+.tarjeta-gastronomica.recomendado {
+    border-color: var(--color-acento);
+}
+
+.tarjeta-gastronomica .imagen-tarjeta {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.tarjeta-gastronomica .imagen-tarjeta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transicion-lenta);
+}
+
+.tarjeta-gastronomica:hover .imagen-tarjeta img {
+    transform: scale(1.05);
+}
+
+.badge-recomendado {
+    position: absolute;
+    top: var(--espacio-md);
+    left: var(--espacio-md);
+    background: var(--color-acento);
+    color: var(--color-texto-oscuro);
+    padding: var(--espacio-xs) var(--espacio-sm);
+    border-radius: var(--radio-borde-md);
+    font-size: var(--tamano-fuente-xs);
+    font-weight: 600;
+}
+
+.badge-tipo {
+    position: absolute;
+    bottom: var(--espacio-md);
+    left: var(--espacio-md);
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: var(--espacio-xs) var(--espacio-sm);
+    border-radius: var(--radio-borde-md);
+    font-size: var(--tamano-fuente-xs);
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+}
+
+.tarjeta-gastronomica .contenido-tarjeta {
+    padding: var(--espacio-xl);
+}
+
+.titulo-establecimiento {
+    font-size: var(--tamano-fuente-lg);
+    font-weight: 600;
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-sm);
+    line-height: 1.2;
+}
+
+.descripcion-establecimiento {
+    color: var(--color-texto-medio);
+    line-height: 1.5;
+    margin-bottom: var(--espacio-lg);
+}
+
+.info-establecimiento {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-sm);
+    margin-bottom: var(--espacio-lg);
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espacio-sm);
+}
+
+.icono-info {
+    font-size: var(--tamano-fuente-sm);
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.texto-info {
+    color: var(--color-texto-medio);
+    font-size: var(--tamano-fuente-sm);
+    line-height: 1.4;
+}
+
+.especialidades h5 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-sm);
+    font-size: var(--tamano-fuente-sm);
+    font-weight: 600;
+}
+
+.lista-especialidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espacio-xs);
+}
+
+.especialidad {
+    display: inline-block;
+    padding: var(--espacio-xs) var(--espacio-sm);
+    background: var(--color-fondo-claro);
+    color: var(--color-texto-medio);
+    border-radius: var(--radio-borde-md);
+    font-size: var(--tamano-fuente-xs);
+    font-weight: 500;
+}
+
+/* Recomendaciones */
+.seccion-recomendaciones {
+    padding: var(--espacio-3xl) 0;
+    background: var(--color-fondo-claro);
+}
+
+.grid-recomendaciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--espacio-2xl);
+    margin-top: var(--espacio-2xl);
+}
+
+.tarjeta-recomendacion {
+    background: var(--color-fondo-blanco);
+    padding: var(--espacio-2xl);
+    border-radius: var(--radio-borde-xl);
+    box-shadow: var(--sombra-media);
+    border-left: 4px solid var(--color-acento);
+}
+
+.icono-recomendacion {
+    font-size: 2rem;
+    margin-bottom: var(--espacio-md);
+}
+
+.tarjeta-recomendacion h3 {
+    color: var(--color-texto-oscuro);
+    margin-bottom: var(--espacio-md);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.tarjeta-recomendacion p {
+    color: var(--color-texto-medio);
+    line-height: 1.5;
+    margin-bottom: var(--espacio-lg);
+}
+
+.lugar-recomendacion {
+    color: var(--color-primario);
+    font-weight: 500;
+}
+
+/* Mapa Gastronómico */
+.seccion-mapa-gastronomico {
+    padding: var(--espacio-3xl) 0;
+}
+
+.contenedor-mapa-gastronomico {
+    margin-top: var(--espacio-xl);
+}
+
+/* Estados Vacíos */
+.estado-vacio-gastronomia {
+    text-align: center;
+    padding: var(--espacio-3xl);
+    background: var(--color-fondo-blanco);
+    border-radius: var(--radio-borde-xl);
+    border: 2px dashed var(--color-texto-muy-claro);
+}
+
+.estado-vacio-gastronomia .icono-estado {
+    font-size: 4rem;
+    margin-bottom: var(--espacio-lg);
+    opacity: 0.5;
+}
+
+.estado-vacio-gastronomia h3 {
+    color: var(--color-texto-medio);
+    margin-bottom: var(--espacio-md);
+}
+
+.estado-vacio-gastronomia p {
+    color: var(--color-texto-claro);
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .grid-opciones-gastronomicas {
+        grid-template-columns: 1fr;
+    }
+    
+    .grid-tipos-gastronomia {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .grid-recomendaciones {
+        grid-template-columns: 1fr;
+    }
+    
+    .estadisticas-gastronomia {
+        gap: var(--espacio-xl);
+    }
+    
+    .cabecera-parada-gastronomica {
+        padding: var(--espacio-lg);
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-tipos-gastronomia {
+        grid-template-columns: 1fr;
+    }
+    
+    .titulo-parada {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--espacio-sm);
+    }
+}

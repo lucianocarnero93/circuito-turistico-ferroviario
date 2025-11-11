@@ -1,0 +1,204 @@
+/* ============================================= */
+/* RESPONSIVE: TABLETS (769px - 992px) */
+/* ============================================= */
+
+@media (min-width: 769px) and (max-width: 992px) {
+    /* Ajustes generales para tablet */
+    .contenedor-cabecera {
+        padding: var(--espacio-md) var(--espacio-lg);
+    }
+
+    /* Navegación tablet */
+    .lista-navegacion {
+        gap: var(--espacio-lg);
+    }
+
+    .enlace-navegacion {
+        padding: var(--espacio-sm);
+        font-size: var(--tamano-fuente-sm);
+    }
+
+    /* Hero section tablet */
+    .hero-inicio {
+        margin-top: 80px;
+    }
+
+    .titulo-hero {
+        font-size: var(--tamano-fuente-3xl);
+    }
+
+    /* Grids adaptativos para tablet */
+    .grid-tarjetas-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-tarjetas-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-paradas-destacadas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-testimonios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Sección familia tablet */
+    .contenido-familia {
+        gap: var(--espacio-2xl);
+    }
+
+    .caracteristicas-familia {
+        gap: var(--espacio-lg);
+    }
+
+    /* Contenido pie tablet */
+    .contenido-pie {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--espacio-2xl);
+    }
+
+    .seccion-pie:last-child {
+        grid-column: 1 / -1;
+    }
+
+    /* Mapa interactivo tablet */
+    .map-container {
+        grid-template-columns: 1fr;
+    }
+
+    .map-legend {
+        order: -1;
+    }
+
+    /* Timeline tablet */
+    .timeline::before {
+        left: 25px;
+    }
+
+    .timeline-marker {
+        margin-right: var(--espacio-lg);
+    }
+
+    /* Información práctica tablet */
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--espacio-lg);
+    }
+
+    /* Formularios tablet */
+    .formulario-reserva .grupo-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .paso-reserva {
+        padding: var(--espacio-xl);
+    }
+
+    /* Modal tablet */
+    .modal-content {
+        margin: 5% auto;
+        width: 90%;
+    }
+
+    .modal-large {
+        max-width: 90%;
+    }
+
+    /* Ajustes de espaciado para tablet */
+    .seccion {
+        padding: var(--espacio-2xl) var(--espacio-lg);
+    }
+
+    .contenedor {
+        padding: 0 var(--espacio-lg);
+    }
+
+    /* Tarjetas horizontales tablet */
+    .tarjeta-horizontal {
+        grid-template-columns: 250px 1fr;
+    }
+
+    /* Estadísticas tablet */
+    .grid-estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Utilidades tablet */
+    .oculto-en-tablet {
+        display: none !important;
+    }
+
+    .visible-en-tablet {
+        display: block !important;
+    }
+
+    /* Ajustes de botones para tablet */
+    .acciones-hero {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .boton {
+        min-width: 200px;
+    }
+
+    /* Mejoras de layout para tablet */
+    .contenedor-cabecera,
+    .contenedor-pie,
+    .contenedor {
+        max-width: 100%;
+    }
+
+    /* Ajustes tipográficos para tablet */
+    h1 {
+        font-size: var(--tamano-fuente-3xl);
+    }
+
+    h2 {
+        font-size: var(--tamano-fuente-2xl);
+    }
+
+    .titulo-seccion {
+        margin-bottom: var(--espacio-xl);
+    }
+}
+
+/* Tablets en landscape */
+@media (min-width: 769px) and (max-width: 992px) and (orientation: landscape) {
+    .hero-inicio {
+        height: auto;
+        min-height: auto;
+        padding: var(--espacio-3xl) 0;
+    }
+
+    .contenido-hero {
+        padding: var(--espacio-xl) 0;
+    }
+}
+
+/* Tablets grandes (993px - 1200px) */
+@media (min-width: 993px) and (max-width: 1200px) {
+    /* Ajustes menores para tablets grandes */
+    .contenedor-cabecera,
+    .contenedor-pie,
+    .contenedor {
+        max-width: 100%;
+        padding-left: var(--espacio-xl);
+        padding-right: var(--espacio-xl);
+    }
+
+    .grid-tarjetas-4 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contenido-pie {
+        grid-template-columns: 2fr 1fr 1fr;
+    }
+
+    .seccion-pie:last-child {
+        grid-column: 1 / -1;
+        margin-top: var(--espacio-xl);
+    }
+}

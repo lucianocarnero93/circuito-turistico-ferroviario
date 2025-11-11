@@ -1,0 +1,185 @@
+/* ============================================= */
+/* ESTILOS DE TIPOGRAFÍA */
+/* ============================================= */
+
+/* Jerarquía de encabezados */
+h1 {
+    font-size: var(--tamano-fuente-4xl);
+    font-weight: 700;
+    color: var(--color-texto-oscuro);
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: var(--tamano-fuente-3xl);
+    font-weight: 600;
+    color: var(--color-texto-oscuro);
+    line-height: 1.2;
+}
+
+h3 {
+    font-size: var(--tamano-fuente-2xl);
+    font-weight: 600;
+    color: var(--color-texto-oscuro);
+    line-height: 1.3;
+}
+
+h4 {
+    font-size: var(--tamano-fuente-xl);
+    font-weight: 500;
+    color: var(--color-texto-oscuro);
+}
+
+h5 {
+    font-size: var(--tamano-fuente-lg);
+    font-weight: 500;
+    color: var(--color-texto-medio);
+}
+
+h6 {
+    font-size: var(--tamano-fuente-base);
+    font-weight: 500;
+    color: var(--color-texto-medio);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Párrafos y texto */
+p {
+    font-size: var(--tamano-fuente-base);
+    line-height: 1.6;
+    color: var(--color-texto-medio);
+}
+
+.texto-grande {
+    font-size: var(--tamano-fuente-lg);
+    line-height: 1.5;
+}
+
+.texto-pequeno {
+    font-size: var(--tamano-fuente-sm);
+    line-height: 1.4;
+}
+
+.texto-muy-pequeno {
+    font-size: var(--tamano-fuente-xs);
+    line-height: 1.3;
+}
+
+/* Pesos de fuente */
+.texto-ligero {
+    font-weight: 300;
+}
+
+.texto-normal {
+    font-weight: 400;
+}
+
+.texto-medio {
+    font-weight: 500;
+}
+
+.texto-semibold {
+    font-weight: 600;
+}
+
+.texto-bold {
+    font-weight: 700;
+}
+
+/* Colores de texto */
+.texto-primario {
+    color: var(--color-primario);
+}
+
+.texto-secundario {
+    color: var(--color-secundario);
+}
+
+.texto-acento {
+    color: var(--color-acento);
+}
+
+.texto-blanco {
+    color: white;
+}
+
+.texto-exito {
+    color: var(--color-exito);
+}
+
+.texto-error {
+    color: var(--color-error);
+}
+
+.texto-advertencia {
+    color: var(--color-advertencia);
+}
+
+/* Alineación */
+.texto-centrado {
+    text-align: center;
+}
+
+.texto-izquierda {
+    text-align: left;
+}
+
+.texto-derecha {
+    text-align: right;
+}
+
+/* Transformaciones */
+.texto-mayusculas {
+    text-transform: uppercase;
+}
+
+.texto-minusculas {
+    text-transform: lowercase;
+}
+
+.texto-capitalizado {
+    text-transform: capitalize;
+}
+
+/* Espaciado */
+.espaciado-linea-normal {
+    line-height: 1.6;
+}
+
+.espaciado-linea-compacto {
+    line-height: 1.4;
+}
+
+.espaciado-linea-amplio {
+    line-height: 1.8;
+}
+
+/* Títulos de sección */
+.titulo-seccion {
+    text-align: center;
+    margin-bottom: var(--espacio-2xl);
+    position: relative;
+}
+
+.titulo-seccion::after {
+    content: '';
+    position: absolute;
+    bottom: -var(--espacio-md);
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: var(--color-primario);
+    border-radius: var(--radio-borde-sm);
+}
+
+.subtitulo-seccion {
+    text-align: center;
+    color: var(--color-texto-medio);
+    font-size: var(--tamano-fuente-lg);
+    margin-bottom: var(--espacio-xl);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}

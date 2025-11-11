@@ -1,0 +1,219 @@
+/* ============================================= */
+/* COMPONENTE: Header */
+/* ============================================= */
+
+.cabecera-principal {
+    background: var(--color-fondo-blanco);
+    box-shadow: var(--sombra-suave);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: var(--z-fijo);
+    transition: all var(--transicion-normal);
+}
+
+.cabecera-principal.scrolled {
+    box-shadow: var(--sombra-media);
+}
+
+.contenedor-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--espacio-md) var(--espacio-xl);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.enlace-logo {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-sm);
+    text-decoration: none;
+}
+
+.icono-logo {
+    font-size: 2rem;
+}
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.titulo-logo {
+    font-size: var(--tamano-fuente-lg);
+    font-weight: 700;
+    color: var(--color-primario);
+}
+
+.subtitulo-logo {
+    font-size: var(--tamano-fuente-sm);
+    color: var(--color-texto-medio);
+    font-weight: 500;
+}
+
+/* Navegación Principal */
+.navegacion-principal {
+    display: flex;
+}
+
+.lista-navegacion {
+    display: flex;
+    gap: var(--espacio-xl);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.elemento-navegacion {
+    position: relative;
+}
+
+.enlace-navegacion {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-sm);
+    padding: var(--espacio-sm) var(--espacio-md);
+    color: var(--color-texto-oscuro);
+    font-weight: 500;
+    transition: all var(--transicion-normal);
+    border-radius: var(--radio-borde-md);
+}
+
+.enlace-navegacion:hover {
+    color: var(--color-primario);
+    background: var(--color-fondo-claro);
+}
+
+.enlace-navegacion.destacado {
+    background: var(--color-primario);
+    color: white;
+    border-radius: var(--radio-borde-lg);
+}
+
+.enlace-navegacion.destacado:hover {
+    background: var(--color-primario-oscuro);
+    color: white;
+}
+
+.elemento-navegacion.activo .enlace-navegacion {
+    color: var(--color-primario);
+    font-weight: 600;
+}
+
+.elemento-navegacion.activo .enlace-navegacion::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 6px;
+    background: var(--color-primario);
+    border-radius: 50%;
+}
+
+/* Menú Móvil */
+.boton-menu-movil {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+    padding: var(--espacio-sm);
+}
+
+.boton-menu-movil span {
+    width: 25px;
+    height: 3px;
+    background: var(--color-texto-oscuro);
+    transition: all var(--transicion-normal);
+    border-radius: 2px;
+}
+
+.boton-menu-movil.activo span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.boton-menu-movil.activo span:nth-child(2) {
+    opacity: 0;
+}
+
+.boton-menu-movil.activo span:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+}
+
+.overlay-menu-movil {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: var(--z-modal);
+    opacity: 0;
+    visibility: hidden;
+    transition: all var(--transicion-normal);
+}
+
+.overlay-menu-movil.activo {
+    opacity: 1;
+    visibility: visible;
+}
+
+.navegacion-movil {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 100%;
+    background: var(--color-fondo-blanco);
+    padding: var(--espacio-3xl) var(--espacio-xl);
+    transform: translateX(100%);
+    transition: transform var(--transicion-normal);
+}
+
+.overlay-menu-movil.activo .navegacion-movil {
+    transform: translateX(0);
+}
+
+.lista-navegacion-movil {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.lista-navegacion-movil li {
+    margin-bottom: var(--espacio-lg);
+}
+
+.lista-navegacion-movil a {
+    display: block;
+    padding: var(--espacio-md);
+    color: var(--color-texto-oscuro);
+    font-weight: 500;
+    font-size: var(--tamano-fuente-lg);
+    border-radius: var(--radio-borde-md);
+    transition: all var(--transicion-normal);
+}
+
+.lista-navegacion-movil a:hover {
+    background: var(--color-fondo-claro);
+    color: var(--color-primario);
+}
+
+.lista-navegacion-movil a.destacado {
+    background: var(--color-primario);
+    color: white;
+}
+
+.lista-navegacion-movil a.destacado:hover {
+    background: var(--color-primario-oscuro);
+}

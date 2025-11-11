@@ -1,0 +1,327 @@
+/* ============================================= */
+/* RESPONSIVE: DISPOSITIVOS MÓVILES (≤ 768px) */
+/* ============================================= */
+
+@media (max-width: 768px) {
+    /* Ajustes generales */
+    html {
+        font-size: 14px;
+    }
+
+    .contenedor-cabecera {
+        padding: var(--espacio-md);
+    }
+
+    /* Navegación móvil */
+    .navegacion-principal {
+        display: none;
+    }
+
+    .boton-menu-movil {
+        display: flex;
+    }
+
+    /* Hero section móvil */
+    .hero-inicio {
+        margin-top: 70px;
+        padding: var(--espacio-2xl) 0;
+        height: auto;
+        min-height: auto;
+    }
+
+    .titulo-hero {
+        font-size: var(--tamano-fuente-3xl);
+    }
+
+    .linea-titulo {
+        display: inline;
+    }
+
+    .acciones-hero {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .boton {
+        width: 100%;
+        max-width: 300px;
+        justify-content: center;
+    }
+
+    /* Estadísticas móvil */
+    .grid-estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--espacio-lg);
+    }
+
+    .tarjeta-estadistica {
+        padding: var(--espacio-lg);
+    }
+
+    .numero-estadistica {
+        font-size: var(--tamano-fuente-2xl);
+    }
+
+    /* Sección acerca móvil */
+    .grid-acerca {
+        grid-template-columns: 1fr;
+        gap: var(--espacio-xl);
+    }
+
+    .tarjeta-acerca {
+        padding: var(--espacio-xl);
+    }
+
+    /* Paradas destacadas móvil */
+    .grid-paradas-destacadas {
+        grid-template-columns: 1fr;
+        gap: var(--espacio-xl);
+    }
+
+    .tarjeta-horizontal {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen-tarjeta img {
+        height: 200px;
+    }
+
+    /* Sección familia móvil */
+    .contenido-familia {
+        grid-template-columns: 1fr;
+        gap: var(--espacio-xl);
+    }
+
+    .caracteristicas-familia {
+        gap: var(--espacio-lg);
+    }
+
+    .imagen-familia img {
+        height: 300px;
+    }
+
+    .badge-familia {
+        position: static;
+        margin-top: var(--espacio-lg);
+        text-align: center;
+    }
+
+    /* Testimonios móvil */
+    .grid-testimonios {
+        grid-template-columns: 1fr;
+        gap: var(--espacio-lg);
+    }
+
+    .tarjeta-testimonio {
+        padding: var(--espacio-xl);
+    }
+
+    /* CTA móvil */
+    .acciones-cta {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .caracteristicas-cta {
+        flex-direction: column;
+        gap: var(--espacio-md);
+        text-align: center;
+    }
+
+    /* Timeline de circuito móvil */
+    .timeline::before {
+        left: 20px;
+    }
+
+    .timeline-marker {
+        margin-right: var(--espacio-lg);
+    }
+
+    .marker-number {
+        width: 40px;
+        height: 40px;
+        font-size: var(--tamano-fuente-base);
+    }
+
+    .marker-icon {
+        font-size: var(--tamano-fuente-lg);
+    }
+
+    /* Mapa interactivo móvil */
+    .map-container {
+        grid-template-columns: 1fr;
+    }
+
+    .map-legend {
+        order: -1;
+    }
+
+    /* Información práctica móvil */
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: var(--espacio-lg);
+    }
+
+    .info-card {
+        padding: var(--espacio-lg);
+    }
+
+    /* Modal móvil */
+    .modal-content {
+        margin: 10% auto;
+        width: 95%;
+        padding: var(--espacio-lg);
+    }
+
+    .modal-large {
+        max-width: 95%;
+    }
+
+    .modal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Formularios móvil */
+    .formulario-reserva .grupo-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .paso-reserva {
+        padding: var(--espacio-lg);
+    }
+
+    /* Grid de tarjetas móvil */
+    .grid-tarjetas-2,
+    .grid-tarjetas-3,
+    .grid-tarjetas-4 {
+        grid-template-columns: 1fr;
+    }
+
+    /* Utilidades móvil */
+    .texto-centrado-movil {
+        text-align: center;
+    }
+
+    .oculto-en-movil {
+        display: none !important;
+    }
+
+    .visible-en-movil {
+        display: block !important;
+    }
+
+    /* Ajustes de espaciado para móvil */
+    .seccion {
+        padding: var(--espacio-2xl) var(--espacio-md);
+    }
+
+    .contenedor {
+        padding: 0 var(--espacio-md);
+    }
+
+    /* Botón flotante móvil */
+    .boton-flotante {
+        bottom: var(--espacio-lg);
+        right: var(--espacio-lg);
+        width: 50px;
+        height: 50px;
+    }
+
+    .boton-volver-arriba {
+        bottom: var(--espacio-lg);
+        right: var(--espacio-lg);
+        width: 44px;
+        height: 44px;
+    }
+
+    /* Ajustes de tipografía para móvil */
+    h1 {
+        font-size: var(--tamano-fuente-3xl);
+    }
+
+    h2 {
+        font-size: var(--tamano-fuente-2xl);
+    }
+
+    h3 {
+        font-size: var(--tamano-fuente-xl);
+    }
+
+    .titulo-seccion::after {
+        bottom: -var(--espacio-sm);
+    }
+
+    /* Mejoras de touch para móvil */
+    .boton,
+    .enlace-navegacion,
+    .enlace-social {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    input,
+    textarea,
+    select {
+        font-size: 16px; /* Previene zoom en iOS */
+    }
+
+    /* Scroll suave mejorado para móvil */
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* Móviles pequeños (≤ 480px) */
+@media (max-width: 480px) {
+    .grid-estadisticas {
+        grid-template-columns: 1fr;
+    }
+
+    .metadatos-tarjeta {
+        flex-direction: column;
+        gap: var(--espacio-md);
+    }
+
+    .stop-actions {
+        flex-direction: column;
+    }
+
+    .boton-group {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .boton-group .boton {
+        width: 100%;
+    }
+
+    .logo .texto-logo {
+        display: none;
+    }
+
+    .contenedor-cabecera {
+        padding: var(--espacio-sm);
+    }
+
+    .hero-inicio {
+        margin-top: 60px;
+    }
+
+    /* Ajustes para pantallas muy pequeñas */
+    .contenido-hero,
+    .contenedor,
+    .contenedor-pie {
+        padding-left: var(--espacio-md);
+        padding-right: var(--espacio-md);
+    }
+
+    /* Mejoras de legibilidad en móviles pequeños */
+    p {
+        font-size: var(--tamano-fuente-base);
+        line-height: 1.5;
+    }
+
+    .texto-grande {
+        font-size: var(--tamano-fuente-base);
+    }
+}

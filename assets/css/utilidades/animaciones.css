@@ -1,0 +1,256 @@
+/* ============================================= */
+/* UTILIDADES: ANIMACIONES Y TRANSICIONES */
+/* ============================================= */
+
+/* Animaciones de Entrada */
+@keyframes desvanecer-entrada {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes deslizar-izquierda {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes deslizar-derecha {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes escalar-entrada {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Aplicar Animaciones */
+.animacion-entrada {
+    animation: desvanecer-entrada 0.6s ease-out;
+}
+
+.animacion-izquierda {
+    animation: deslizar-izquierda 0.6s ease-out;
+}
+
+.animacion-derecha {
+    animation: deslizar-derecha 0.6s ease-out;
+}
+
+.animacion-escala {
+    animation: escalar-entrada 0.5s ease-out;
+}
+
+/* Animaciones con Retraso */
+.retraso-1 { animation-delay: 0.1s; }
+.retraso-2 { animation-delay: 0.2s; }
+.retraso-3 { animation-delay: 0.3s; }
+.retraso-4 { animation-delay: 0.4s; }
+.retraso-5 { animation-delay: 0.5s; }
+
+/* Efectos de Hover */
+.efecto-elevar {
+    transition: all var(--transicion-normal);
+}
+
+.efecto-elevar:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--sombra-fuerte);
+}
+
+.efecto-escala {
+    transition: transform var(--transicion-normal);
+}
+
+.efecto-escala:hover {
+    transform: scale(1.05);
+}
+
+.efecto-brillar {
+    position: relative;
+    overflow: hidden;
+}
+
+.efecto-brillar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+    transition: left var(--transicion-lenta);
+}
+
+.efecto-brillar:hover::before {
+    left: 100%;
+}
+
+/* Animaciones de Carga */
+@keyframes girar {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes brillar {
+    0% { background-position: -200px 0; }
+    100% { background-position: calc(200px + 100%) 0; }
+}
+
+.cargando-girar {
+    animation: girar 1s linear infinite;
+}
+
+.cargando-latido {
+    animation: latido 2s ease-in-out infinite;
+}
+
+.cargando-flotar {
+    animation: flotar 3s ease-in-out infinite;
+}
+
+.cargando-brillar {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200px 100%;
+    animation: brillar 1.5s infinite;
+}
+
+/* Animaciones de Atención */
+@keyframes vibrar {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+@keyframes parpadear {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.llamar-atencion-vibrar {
+    animation: vibrar 0.5s ease-in-out;
+}
+
+.llamar-atencion-parpadear {
+    animation: parpadear 1s ease-in-out 3;
+}
+
+/* Transiciones Suaves */
+.transicion-todas {
+    transition: all var(--transicion-normal);
+}
+
+.transicion-colores {
+    transition: color var(--transicion-normal), background-color var(--transicion-normal), border-color var(--transicion-normal);
+}
+
+.transicion-transformacion {
+    transition: transform var(--transicion-normal);
+}
+
+.transicion-opacidad {
+    transition: opacity var(--transicion-normal);
+}
+
+/* Estados de Animación */
+.oculto {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+/* Utilidades de Animación */
+.animacion-pausada {
+    animation-play-state: paused;
+}
+
+.animacion-corriendo {
+    animation-play-state: running;
+}
+
+.sin-animacion {
+    animation: none !important;
+}
+
+.sin-transicion {
+    transition: none !important;
+}
+
+/* Animaciones Específicas para Componentes */
+.animacion-modal-entrada {
+    animation: desvanecer-entrada 0.3s ease-out;
+}
+
+.animacion-modal-salida {
+    animation: desvanecer-entrada 0.3s ease-out reverse;
+}
+
+.animacion-notificacion {
+    animation: deslizar-derecha 0.5s ease-out, desvanecer-entrada 0.5s ease-out;
+}
+
+.animacion-progreso {
+    animation: brillar 2s infinite;
+}
+
+/* Reduce Motion para Accesibilidad */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+    
+    .animacion-entrada,
+    .animacion-izquierda,
+    .animacion-derecha,
+    .animacion-escala {
+        animation: none;
+    }
+    
+    .efecto-elevar:hover,
+    .efecto-escala:hover {
+        transform: none;
+    }
+}

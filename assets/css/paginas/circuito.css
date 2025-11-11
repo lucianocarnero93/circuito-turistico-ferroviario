@@ -1,0 +1,462 @@
+/* ============================================= */
+/* ESTILOS ESPECÍFICOS: PÁGINA CIRCUITO */
+/* ============================================= */
+
+/* Hero del Circuito */
+.hero-circuito {
+    background: linear-gradient(135deg, var(--color-primario) 0%, var(--color-secundario) 100%);
+    text-align: center;
+    padding: 120px 0 80px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.estadisticas-circuito {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--espacio-lg);
+    margin-top: var(--espacio-2xl);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tarjeta-estadistica-circuito {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: var(--espacio-lg);
+    border-radius: var(--radio-borde-lg);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-md);
+    color: white;
+}
+
+.icono-estadistica {
+    font-size: 2rem;
+}
+
+.info-estadistica {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.numero-estadistica {
+    font-size: var(--tamano-fuente-xl);
+    font-weight: 700;
+}
+
+.etiqueta-estadistica {
+    font-size: var(--tamano-fuente-sm);
+    opacity: 0.9;
+}
+
+/* Mapa Interactivo */
+.seccion-mapa {
+    background: var(--color-fondo-claro);
+    padding: var(--espacio-3xl) 0;
+}
+
+.contenedor-mapa {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: var(--espacio-2xl);
+    margin-top: var(--espacio-xl);
+}
+
+.mapa-interactivo {
+    background: var(--color-fondo-blanco);
+    border-radius: var(--radio-borde-xl);
+    overflow: hidden;
+    box-shadow: var(--sombra-media);
+    min-height: 500px;
+    position: relative;
+}
+
+.placeholder-mapa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: var(--color-texto-medio);
+}
+
+.contenido-placeholder {
+    text-align: center;
+}
+
+.icono-placeholder {
+    font-size: 4rem;
+    margin-bottom: var(--espacio-md);
+}
+
+.leyenda-mapa {
+    background: var(--color-fondo-blanco);
+    padding: var(--espacio-xl);
+    border-radius: var(--radio-borde-xl);
+    box-shadow: var(--sombra-media);
+    height: fit-content;
+}
+
+.items-leyenda {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-md);
+    margin-top: var(--espacio-md);
+}
+
+.item-leyenda {
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-md);
+}
+
+.color-leyenda {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid var(--color-fondo-blanco);
+    box-shadow: var(--sombra-suave);
+}
+
+.color-leyenda.historica { background: var(--color-parada-historica); }
+.color-leyenda.natural { background: var(--color-parada-natural); }
+.color-leyenda.gastronomica { background: var(--color-parada-gastronomica); }
+.color-leyenda.recreativa { background: var(--color-parada-recreativa); }
+
+/* Timeline de Paradas */
+.linea-tiempo {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.linea-tiempo::before {
+    content: '';
+    position: absolute;
+    left: 30px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--color-primario), var(--color-secundario));
+}
+
+.item-tiempo {
+    display: flex;
+    margin-bottom: var(--espacio-2xl);
+    position: relative;
+}
+
+.marcador-tiempo {
+    position: relative;
+    z-index: 2;
+    margin-right: var(--espacio-xl);
+}
+
+.numero-marcador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: var(--color-fondo-blanco);
+    border: 3px solid var(--color-primario);
+    border-radius: 50%;
+    font-weight: 700;
+    color: var(--color-primario);
+    font-size: var(--tamano-fuente-lg);
+    box-shadow: var(--sombra-media);
+}
+
+.icono-marcador {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: var(--tamano-fuente-xl);
+}
+
+.contenido-tiempo {
+    flex: 1;
+}
+
+.tarjeta-parada-horizontal {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    min-height: 250px;
+}
+
+.tarjeta-parada-horizontal .imagen-tarjeta img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.badge-tipo-parada {
+    position: absolute;
+    top: var(--espacio-md);
+    left: var(--espacio-md);
+    padding: var(--espacio-sm) var(--espacio-md);
+    border-radius: var(--radio-borde-lg);
+    color: white;
+    font-size: var(--tamano-fuente-xs);
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+}
+
+.badge-tipo-parada.historica { background: rgba(139, 69, 19, 0.9); }
+.badge-tipo-parada.natural { background: rgba(46, 139, 87, 0.9); }
+.badge-tipo-parada.gastronomica { background: rgba(212, 175, 55, 0.9); }
+.badge-tipo-parada.recreativa { background: rgba(106, 90, 205, 0.9); }
+
+.metadatos-parada {
+    display: flex;
+    gap: var(--espacio-xl);
+    margin-bottom: var(--espacio-lg);
+    flex-wrap: wrap;
+}
+
+.caracteristicas-parada {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espacio-sm);
+    margin-bottom: var(--espacio-lg);
+}
+
+.acciones-parada {
+    display: flex;
+    gap: var(--espacio-md);
+}
+
+/* Información Práctica */
+.seccion-informacion-practica {
+    padding: var(--espacio-3xl) 0;
+}
+
+.grid-informacion {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--espacio-2xl);
+    margin-top: var(--espacio-2xl);
+}
+
+.tarjeta-informacion {
+    background: var(--color-fondo-blanco);
+    padding: var(--espacio-xl);
+    border-radius: var(--radio-borde-xl);
+    box-shadow: var(--sombra-media);
+    border-top: 4px solid var(--color-primario);
+}
+
+.icono-informacion {
+    font-size: 2.5rem;
+    margin-bottom: var(--espacio-md);
+}
+
+.lista-informacion {
+    list-style: none;
+    margin: var(--espacio-lg) 0 0 0;
+}
+
+.lista-informacion li {
+    padding: var(--espacio-sm) 0;
+    border-bottom: 1px solid var(--color-texto-muy-claro);
+    position: relative;
+    padding-left: var(--espacio-lg);
+}
+
+.lista-informacion li:before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--color-primario);
+    font-weight: bold;
+}
+
+.lista-informacion li:last-child {
+    border-bottom: none;
+}
+
+.tarjeta-precios {
+    border-top-color: var(--color-acento);
+}
+
+.lista-precios {
+    margin-top: var(--espacio-lg);
+}
+
+.item-precio {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--espacio-md) 0;
+    border-bottom: 1px solid var(--color-texto-muy-claro);
+}
+
+.item-precio:last-child {
+    border-bottom: none;
+}
+
+.etiqueta-precio {
+    flex: 1;
+}
+
+.monto-precio {
+    font-weight: 700;
+    color: var(--color-primario);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.item-precio.destacado {
+    background: var(--color-acento);
+    margin: 0 calc(-1 * var(--espacio-xl));
+    padding: var(--espacio-md) var(--espacio-xl);
+    border-radius: var(--radio-borde-md);
+}
+
+.item-precio.destacado .monto-precio {
+    color: var(--color-texto-oscuro);
+}
+
+.info-encuentro {
+    margin-top: var(--espacio-lg);
+}
+
+.tiempo-encuentro {
+    margin-top: var(--espacio-md);
+}
+
+.badge-tiempo {
+    background: var(--color-primario);
+    color: white;
+    padding: var(--espacio-sm) var(--espacio-md);
+    border-radius: var(--radio-borde-lg);
+    font-size: var(--tamano-fuente-sm);
+}
+
+/* Modal */
+.modal-grande {
+    max-width: 900px;
+}
+
+.grid-modal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--espacio-2xl);
+}
+
+.imagen-modal {
+    position: relative;
+    border-radius: var(--radio-borde-lg);
+    overflow: hidden;
+}
+
+.imagen-modal img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.overlay-imagen {
+    position: absolute;
+    top: var(--espacio-md);
+    left: var(--espacio-md);
+}
+
+.tipo-parada {
+    padding: var(--espacio-sm) var(--espacio-md);
+    border-radius: var(--radio-borde-lg);
+    color: white;
+    font-size: var(--tamano-fuente-xs);
+    font-weight: 600;
+}
+
+.tipo-parada.historica { background: var(--color-parada-historica); }
+.tipo-parada.natural { background: var(--color-parada-natural); }
+.tipo-parada.gastronomica { background: var(--color-parada-gastronomica); }
+.tipo-parada.recreativa { background: var(--color-parada-recreativa); }
+
+.seccion-detalle {
+    margin-bottom: var(--espacio-xl);
+}
+
+.seccion-detalle h3 {
+    color: var(--color-primario);
+    margin-bottom: var(--espacio-md);
+    font-size: var(--tamano-fuente-lg);
+}
+
+.grid-metadatos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: var(--espacio-md);
+}
+
+.tarjeta-metadato {
+    background: var(--color-fondo-claro);
+    padding: var(--espacio-md);
+    border-radius: var(--radio-borde-md);
+    display: flex;
+    align-items: center;
+    gap: var(--espacio-md);
+}
+
+.tarjeta-metadato .icono-metadato {
+    font-size: var(--tamano-fuente-xl);
+}
+
+.contenedor-qr {
+    text-align: center;
+    padding: var(--espacio-md);
+    background: var(--color-fondo-claro);
+    border-radius: var(--radio-borde-lg);
+}
+
+.contenedor-qr img {
+    max-width: 200px;
+    margin-bottom: var(--espacio-md);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .estadisticas-circuito {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .contenedor-mapa {
+        grid-template-columns: 1fr;
+    }
+    
+    .tarjeta-parada-horizontal {
+        grid-template-columns: 1fr;
+    }
+    
+    .metadatos-parada {
+        flex-direction: column;
+        gap: var(--espacio-md);
+    }
+    
+    .acciones-parada {
+        flex-direction: column;
+    }
+    
+    .grid-modal {
+        grid-template-columns: 1fr;
+    }
+    
+    .linea-tiempo::before {
+        left: 20px;
+    }
+    
+    .marcador-tiempo {
+        margin-right: var(--espacio-lg);
+    }
+    
+    .numero-marcador {
+        width: 40px;
+        height: 40px;
+        font-size: var(--tamano-fuente-base);
+    }
+}
